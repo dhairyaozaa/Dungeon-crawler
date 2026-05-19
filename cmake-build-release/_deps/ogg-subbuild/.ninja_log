@@ -1,0 +1,21 @@
+# ninja log v6
+3	68	7963829353012846	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	ae6543663b0750ff
+3	68	7963829353012846	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	ae6543663b0750ff
+68	3397	7963829386300989	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	f91f92770f547f6a
+68	3397	7963829386300989	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	f91f92770f547f6a
+3397	3560	7963829386360828	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	3d51d3161dda2406
+3397	3560	7963829386360828	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	3d51d3161dda2406
+3561	3626	7963829388595372	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	71edcfd416208a01
+3561	3626	7963829388595372	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	71edcfd416208a01
+3627	3686	7963829389193776	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	e85086eb8a95e660
+3627	3686	7963829389193776	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	e85086eb8a95e660
+3686	3746	7963829389792511	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	8673ed28a39bc322
+3686	3746	7963829389792511	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	8673ed28a39bc322
+3746	3805	7963829390380614	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	6e26f0a4c8de86b8
+3746	3805	7963829390380614	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	6e26f0a4c8de86b8
+3806	3865	7963829390979354	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	b7229006deb66ac
+3806	3865	7963829390979354	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	b7229006deb66ac
+3866	3949	7963829391827094	CMakeFiles/ogg-populate-complete	f5ead6579980eff6
+3866	3949	7963829391827094	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	f5ead6579980eff6
+3866	3949	7963829391827094	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete	f5ead6579980eff6
+3866	3949	7963829391827094	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	f5ead6579980eff6

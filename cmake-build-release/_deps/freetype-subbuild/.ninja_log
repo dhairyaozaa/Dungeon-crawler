@@ -1,0 +1,21 @@
+# ninja log v6
+6	167	7963828937789973	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	d9f3c1583c7d2705
+6	167	7963828937789973	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	d9f3c1583c7d2705
+167	40263	7963829338711094	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	598e09ab47458934
+167	40263	7963829338711094	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	598e09ab47458934
+40265	40760	7963829338880680	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	ff229a70d129f50f
+40265	40760	7963829338880680	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	ff229a70d129f50f
+40760	40906	7963829345213710	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	9368451130d8a510
+40760	40906	7963829345213710	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	9368451130d8a510
+40906	40971	7963829345871927	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	498e618d09c4b59b
+40906	40971	7963829345871927	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	498e618d09c4b59b
+40971	41040	7963829346540152	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	bf5ce3cbdb1862e5
+40971	41040	7963829346540152	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	bf5ce3cbdb1862e5
+41041	41121	7963829347348022	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	afe7d56ab7b33106
+41041	41121	7963829347348022	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	afe7d56ab7b33106
+41121	41195	7963829348125938	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	6767b5ab3a7e2687
+41121	41195	7963829348125938	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	6767b5ab3a7e2687
+41195	41277	7963829348953691	CMakeFiles/freetype-populate-complete	5933b611239e5f37
+41195	41277	7963829348953691	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	5933b611239e5f37
+41195	41277	7963829348953691	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete	5933b611239e5f37
+41195	41277	7963829348953691	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	5933b611239e5f37

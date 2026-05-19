@@ -1,0 +1,21 @@
+# ninja log v6
+4	92	7963820166388220	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	28f7c3e75f85a29f
+4	92	7963820166388220	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	28f7c3e75f85a29f
+3	160424	7963828816587607	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	5e76340dfe416e1c
+3	160424	7963828816587607	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	5e76340dfe416e1c
+160425	160687	7963828816677384	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	36a8763fb2cc6493
+160425	160687	7963828816677384	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	36a8763fb2cc6493
+160688	160768	7963828820028410	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	4baf78ec3f7a4a40
+160688	160768	7963828820028410	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	4baf78ec3f7a4a40
+160768	160838	7963828820736508	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	a3c684315ee749ff
+160768	160838	7963828820736508	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	a3c684315ee749ff
+160839	160918	7963828821534379	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	795cdba38e436ef
+160839	160918	7963828821534379	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	795cdba38e436ef
+160918	161003	7963828822392082	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	31b1ad178b8f3fb5
+160918	161003	7963828822392082	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	31b1ad178b8f3fb5
+161003	161074	7963828823100199	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	f60bc88033caf6c9
+161003	161074	7963828823100199	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	f60bc88033caf6c9
+161075	161201	7963828824356890	CMakeFiles/sfml-populate-complete	b6838aafe4f5174d
+161075	161201	7963828824356890	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	b6838aafe4f5174d
+161075	161201	7963828824356890	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	b6838aafe4f5174d
+161075	161201	7963828824356890	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	b6838aafe4f5174d

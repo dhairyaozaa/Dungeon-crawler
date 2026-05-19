@@ -1,0 +1,21 @@
+# ninja log v6
+3	69	7963829646826193	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	94942308cd7bfd0
+3	69	7963829646826193	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	94942308cd7bfd0
+70	19148	7963829837511672	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	66ee361419e30110
+70	19148	7963829837511672	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	66ee361419e30110
+19148	19421	7963829837681142	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	e014558b4510c8d9
+19148	19421	7963829837681142	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	e014558b4510c8d9
+19439	19505	7963829841177414	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	99c1993e8d1cf7ca
+19439	19505	7963829841177414	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	99c1993e8d1cf7ca
+19505	19574	7963829841855605	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	57f25fb5a60987c2
+19505	19574	7963829841855605	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	57f25fb5a60987c2
+19574	19638	7963829842504169	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	ca6a06e3fdb37a4e
+19574	19638	7963829842504169	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	ca6a06e3fdb37a4e
+19638	19703	7963829843152232	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	877e14dcf54bc26f
+19638	19703	7963829843152232	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	877e14dcf54bc26f
+19703	19767	7963829843790534	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	d316a7c6a8cc759b
+19703	19767	7963829843790534	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	d316a7c6a8cc759b
+19767	19853	7963829844658201	CMakeFiles/vorbis-populate-complete	96d20e2f6196c2d0
+19767	19853	7963829844658201	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	96d20e2f6196c2d0
+19767	19853	7963829844658201	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	96d20e2f6196c2d0
+19767	19853	7963829844658201	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	96d20e2f6196c2d0

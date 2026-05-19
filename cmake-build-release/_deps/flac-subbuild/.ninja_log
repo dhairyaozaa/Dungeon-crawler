@@ -1,0 +1,21 @@
+# ninja log v6
+3	69	7963829455288314	flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir	b1930eca173c79fb
+3	69	7963829455288314	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir	b1930eca173c79fb
+70	8854	7963829543058692	flac-populate-prefix/src/flac-populate-stamp/flac-populate-download	4cf1ad48f73cd52d
+70	8854	7963829543058692	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-download	4cf1ad48f73cd52d
+8855	9243	7963829543208328	flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	5313063bba53c54f
+8855	9243	7963829543208328	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	5313063bba53c54f
+9256	9416	7963829548698522	flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	6dfa578ddd7552ae
+9256	9416	7963829548698522	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	6dfa578ddd7552ae
+9417	9557	7963829550104741	flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	26e0381d725c88b5
+9417	9557	7963829550104741	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	26e0381d725c88b5
+9558	9627	7963829550872860	flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	bab7a36d4836ada4
+9558	9627	7963829550872860	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	bab7a36d4836ada4
+9627	9690	7963829551501005	flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	2c0037f28a45bd21
+9627	9690	7963829551501005	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	2c0037f28a45bd21
+9691	9756	7963829552149251	flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	8b271722aa13f4a0
+9691	9756	7963829552149251	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	8b271722aa13f4a0
+9756	9842	7963829553016929	CMakeFiles/flac-populate-complete	fb8ad558e0377fae
+9756	9842	7963829553016929	flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	fb8ad558e0377fae
+9756	9842	7963829553016929	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/CMakeFiles/flac-populate-complete	fb8ad558e0377fae
+9756	9842	7963829553016929	C:/Users/admin/Desktop/prj1/cmake-build-release/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	fb8ad558e0377fae
